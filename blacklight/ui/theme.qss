@@ -1,0 +1,202 @@
+/* MC T BLACKLIGHT - Oracle UI Theme */
+
+/* Design Tokens */
+/* Background: near-black charcoal */
+/* Primary accent: Blacklight red (#ff0040) */
+/* Secondary accent: UV purple (#8b00ff) */
+/* Tertiary accent: cyan for status only (#00ffff) */
+/* Neutral text: soft gray (#888888) */
+
+/* Main Window with subtle vignette (corners darker, center slightly lighter) */
+QMainWindow {
+    background: qradialgradient(cx:0.5, cy:0.5, radius:1.0,
+        stop:0 #0b0b0b,
+        stop:0.5 #0a0a0a,
+        stop:1 #090909);
+    color: #ffffff;
+}
+
+/* Central Widget */
+QWidget {
+    background-color: transparent;
+    color: #ffffff;
+    font-family: "JetBrains Mono", "Courier New", monospace;
+}
+
+/* Header Bar */
+QWidget#headerBar {
+    background-color: #0d0d0d;
+    border: none;
+    padding: 12px 20px;
+}
+
+QLabel#brandTitle {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #ff0040;
+    background: transparent;
+    border: none;
+}
+
+QLabel#modeLabel {
+    font-size: 9pt;
+    color: #8b00ff;
+    background: transparent;
+    border: none;
+}
+
+QLabel#statusBadge {
+    font-size: 8pt;
+    color: #00ffff;
+    background-color: rgba(0, 255, 255, 0.1);
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 4px 12px;
+}
+
+QLabel#resonanceLabel {
+    font-size: 7pt;
+    color: #444444;
+    background: transparent;
+    border: none;
+}
+
+QPushButton#exportButton {
+    background-color: transparent;
+    border: 1px solid rgba(136, 136, 136, 0.3);
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 7pt;
+    color: #666666;
+    min-width: 60px;
+}
+
+QPushButton#exportButton:hover {
+    color: #00ffff;
+    border-color: rgba(0, 255, 255, 0.5);
+    background-color: rgba(0, 255, 255, 0.05);
+}
+
+/* Metrics Panel */
+QWidget#metricsPanel {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-top: 1px solid rgba(51, 51, 51, 0.5);
+    border-radius: 0 0 8px 8px;
+    margin: 0 10px;
+}
+
+QLabel#densityMetric,
+QLabel#rhymeMetric,
+QLabel#motifMetric {
+    font-size: 7pt;
+    color: #888888;
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* Oracle Stage (QTextBrowser) */
+QTextBrowser {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    font-size: 12pt;
+    line-height: 1.65;
+    color: #ffffff;
+}
+
+QTextBrowser:focus {
+    border: none;
+    outline: none;
+}
+
+/* Scrollbar */
+QScrollBar:vertical {
+    background-color: #0d0d0d;
+    width: 8px;
+    border: none;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #333333;
+    min-height: 20px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #444444;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* Input Field */
+QPlainTextEdit#invocationInput {
+    background-color: #0a0a0a;
+    border: none;
+    border-bottom: 1px solid #333333;
+    padding: 8px 0px;
+    font-size: 12pt;
+    color: #ffffff;
+    selection-background-color: #00ffff;
+    selection-color: #0a0a0a;
+}
+
+QPlainTextEdit#invocationInput:focus {
+    border-bottom: 2px solid #00ffff;
+    background-color: #0d0d0d;
+}
+
+QPlainTextEdit#invocationInput::placeholder {
+    color: #444444;
+}
+
+/* Buttons */
+QPushButton#invokeButton {
+    background-color: rgba(255, 0, 64, 0.1);
+    border: 2px solid rgba(255, 0, 64, 0.3);
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 11pt;
+    font-weight: bold;
+    color: #888888;
+    text-align: center;
+    min-width: 120px;
+}
+
+QPushButton#invokeButton:hover {
+    color: #00ffff;
+    background-color: rgba(0, 255, 255, 0.15);
+    border-color: rgba(0, 255, 255, 0.5);
+}
+
+QPushButton#invokeButton:pressed {
+    color: #ff0040;
+    background-color: rgba(255, 0, 64, 0.2);
+    border-color: rgba(255, 0, 64, 0.6);
+}
+
+QPushButton#invokeButton:disabled {
+    color: #333333;
+    background-color: rgba(51, 51, 51, 0.1);
+    border-color: rgba(51, 51, 51, 0.2);
+}
+
+/* Status Core Widget */
+QWidget#statusCore {
+    background: transparent;
+    border: none;
+}
+
+/* Energy Rail */
+QWidget#energyRail {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #333333;
+}
+
+/* Message Templates (applied via HTML in QTextBrowser) */
+/* System: muted, small */
+/* User: right-aligned, red, subtle underline */
+/* Oracle: left-aligned, cyan, glow accent */
+
